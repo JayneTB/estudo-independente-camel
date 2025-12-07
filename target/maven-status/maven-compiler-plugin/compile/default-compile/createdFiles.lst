@@ -1,0 +1,4 @@
+abacatinho\Application.class
+processors\ValidacaoProcessor.class
+routes\PedidoRoute.class
+processors\TransformacaoProcessor.class

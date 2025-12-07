@@ -1,0 +1,33 @@
+PASSO A PASSO 
+
+RODE: 
+
+mvn.cmd exec:java "-Dexec.mainClass=abacatinho.Application"
+
+DEIXE EXECUTANDO 
+
+EM DATA/IN 
+
+ADICIONE O PEDIDO
+
+pedido1.json
+
+informações exemplo: 
+
+{
+  "id": 1,
+  "cliente": "Jayne",
+  "valor": 150.75
+}
+
+VAI APARECER NO TERMINAR O PEDIDO SENDO PROCESSADO E REALIZADO!!! 
+
+Lendo arquivo: pedido1.json
+Enviando pedido ao endpoint REST...
+REST recebeu pedido: { ...conteúdo transformado... }
+Pedido enviado com sucesso!
+
+PARA FINALIZA CTRL + C 
+
+E SIM 
+
